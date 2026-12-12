@@ -41,7 +41,7 @@ See also
 Bugs
 =======
 
-https://github.com/themartiancompany/evmfs/-/issues
+https://github.com/themartiancompany/bssid-tools/issues
 
 
 Copyright
